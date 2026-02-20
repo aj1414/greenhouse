@@ -1,0 +1,5 @@
+govee-ble>=0.30.0
+bleak>=0.21.0
+bleak-retry-connector>=3.0.0
+home-assistant-bluetooth>=1.10.0
+bluetooth-data-tools>=1.11.0
